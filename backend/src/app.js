@@ -32,7 +32,13 @@ app.use(
       if (!origin || env.corsOrigins.includes(origin)) {
         return callback(null, true);
       }
-      return callback(new Error(`Origin ${origin} not allowed by CORS`));
+      if (!env.isProd && /^https?:\/\/(localhost|127\.0\.0\.1|172\.\d+\.\d+\.\d+|192\.168\.\d+\.\d+)(:\d+)?$/.test(origin)) {
+        return callback(null, true);
+      }
+      const err = new Error(`Origin ${origin} not allowed by CORS`);
+      err.statusCode = 403;
+      err.code = 'CORS_FORBIDDEN';
+      return callback(err);
     },
     credentials: true,
   })
