@@ -1,0 +1,8 @@
+VIVA PPT OUTLINE (DEMONSTRATION SAMPLE)
+1. Title & Team
+2. Problem Statement
+3. Objectives
+4. System Architecture
+5. ER & DFD Diagrams
+6. Live Demo Screenshots
+7. Conclusion & Future Scope

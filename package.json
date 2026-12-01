@@ -1,0 +1,21 @@
+{
+  "name": "techx-projecthub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TechX ProjectHub - Complete College Project Marketplace by TechXSolutions Academy",
+  "scripts": {
+    "install:all": "npm install && npm --prefix backend install && npm --prefix frontend install",
+    "dev": "concurrently -n API,WEB -c blue,magenta \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "start": "npm --prefix backend run start",
+    "migrate": "npm --prefix backend run migrate",
+    "migrate:undo": "npm --prefix backend run migrate:undo",
+    "seed": "npm --prefix backend run seed",
+    "test": "npm --prefix backend run test"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}

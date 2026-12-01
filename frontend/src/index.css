@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #F8FAFC;
+    color: #0F172A;
+  }
+}
+
+.prose-cms h2 {
+  @apply text-2xl font-bold text-[#14213D] mt-6 mb-3;
+}
+.prose-cms h3 {
+  @apply text-lg font-semibold text-[#0F172A] mt-5 mb-2;
+}
+.prose-cms p {
+  @apply text-[#334155] leading-relaxed mb-3;
+}
+.prose-cms ul {
+  @apply list-disc pl-6 space-y-1.5 text-[#334155] mb-4;
+}

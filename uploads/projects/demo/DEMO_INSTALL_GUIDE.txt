@@ -1,0 +1,5 @@
+INSTALLATION GUIDE (DEMONSTRATION SAMPLE)
+Step 1: Extract the project archive.
+Step 2: Configure database credentials in .env / config.
+Step 3: Import SQL file.
+Step 4: Run start script.
